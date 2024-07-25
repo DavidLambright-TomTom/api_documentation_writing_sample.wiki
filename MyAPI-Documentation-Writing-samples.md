@@ -38,6 +38,31 @@ All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Sec
     `GET` operation is possible only for this request! End point for this operation: 
     `{{baseUrl}}/v1/balance`
 
+    Responses return standard codes.
+    
+    Response code `200 OK`
 
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "eur",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": true,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "eur",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
 
 
