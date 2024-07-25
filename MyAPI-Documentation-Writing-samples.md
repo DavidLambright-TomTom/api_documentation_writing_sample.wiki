@@ -1,0 +1,32 @@
+This is the technical writing portfolio of David Lambright.
+
+# Sample Stripe API Documentation
+## Introduction
+   -> What is Stripe; What's the API all about; Use this API for financial management of online stores.
+## How to connect to the Stripe API
+   -> To connect to the Stripe API, you need to use the base URL: https://api.stripe.com
+   You also need to register for ran account on Stripe.com, to be able to gain full access.
+
+## How to Authenticate the Stripe API 
+   Obtain the API key.
+   Stripe AIP supports the following types of authentication: 
+   - The Stripe API uses [API keys](https://docs.stripe.com/keys) to authenticate requests. You can view and manage your API keys in [the Stripe Dashboard](https://dashboard.stripe.com/login?redirect=/apikeys).
+
+Test mode secret keys have the prefix sk_test_ and live mode secret keys have the prefix sk_live_. Alternatively, you can use [restricted API keys](https://docs.stripe.com/keys#limit-access) for granular permissions.
+
+Your API keys carry many privileges, so be sure to keep them secure! Do not share your secret API keys in publicly accessible areas such as GitHub, client-side code, and so forth.
+
+All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls made over plain HTTP will fail. API requests without authentication will also fail.
+
+## Requests and responses of the Stripe API
+   What kinds of requests you can use....
+   What can you expect as a response....
+
+## Functionality
+   What can you do with the Stripe API?
+
+   As a developer using the Stripe API, you can:
+   - Check balance on a credit card
+   - Create events
+   - Do refunds
+   - Etc.
