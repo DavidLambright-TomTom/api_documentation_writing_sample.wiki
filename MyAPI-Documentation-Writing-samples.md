@@ -30,3 +30,13 @@ All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Sec
    - Create events
    - Do refunds
    - Etc.
+
+### Balance
+    You can use the balance request to find out the available amount on a credit card. 
+
+    `GET` operation is possible only for this request! End point for this operation: 
+    `{{baseUrl}}/v1/balance`
+
+
+
+
