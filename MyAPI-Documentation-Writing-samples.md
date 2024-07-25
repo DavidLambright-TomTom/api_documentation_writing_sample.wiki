@@ -38,9 +38,12 @@ All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Sec
     `GET` operation is possible only for this request! End point for this operation: 
     `{{baseUrl}}/v1/balance`
 
-    Responses return standard codes.
     
-    Response code `200 OK`
+#### Responses
+
+    Responses return standard codes.
+     
+    - Response code `200 OK`
 
 `{`
     `"object": "balance",`
@@ -64,5 +67,10 @@ All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Sec
         `}`
     `]`
 `}`
+
+    - 400 Bad request
+
+#### Parameters
+     Parameter1 - this is when you should use it; type; optional/mandatory; do we have prefixed values; enter an example; 
 
 
