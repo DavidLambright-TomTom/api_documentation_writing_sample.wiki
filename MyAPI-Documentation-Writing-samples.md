@@ -35,8 +35,8 @@ All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Sec
     
     You can use the balance request to find out the available amount on your Stripe account.
 
-    `GET` operation is possible only for this request! End point for this operation: 
-    `{{baseUrl}}/v1/balance`
+    GET operation is possible only for this request! End point for this operation: 
+    {{baseUrl}}/v1/balance
 
     
 #### Responses
